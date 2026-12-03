@@ -44,10 +44,7 @@ function ProjectCard({ p }: { p: ProjectItem }) {
 
       <div className="flex flex-1 flex-col gap-3 p-5">
         <div className="flex items-baseline justify-between gap-3">
-          <div className="relative inline-block group">
-            <h3 className="text-lg font-semibold leading-snug tracking-tight">{p.title}</h3>
-            <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary transform scale-x-0 group-hover:scale-x-100 transition-transform duration-400 origin-left"></span>
-          </div>
+          <h3 className="text-lg font-semibold leading-snug tracking-tight">{p.title}</h3>
           <time dateTime={String(p.year)} className="text-sm text-muted-foreground">
             {p.year}
           </time>
