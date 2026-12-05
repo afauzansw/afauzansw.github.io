@@ -1,18 +1,46 @@
 [
   {
-    "id": "company-a",
-    "company": "Company A",
-    "role": "Senior Laravel Developer",
-    "period": "2023 – Present",
-    "start": "2023-01",
+    "id": "1",
+    "company": "CV Nexteam Teknologi Indonesia",
+    "role": "Fullstack Web Developer",
+    "period": "05/2021 - Present",
+    "start": "2021-05",
     "summary": "One or two sentences about the impact you made.",
     "stack": ["Laravel", "Go", "React"]
   },
   {
-    "id": "company-c",
-    "company": "Company C",
-    "role": "Backend Developer",
-    "period": "2019 – 2021",
-    "start": "2019-01"
+    "id": "2",
+    "company": "Sekawan Media",
+    "role": "Fullstack Web Developer",
+    "period": "01/2025 - 07/2025",
+    "start": "2025-01"
+  },
+  {
+    "id": "3",
+    "company": "5758 Creative Lab",
+    "role": "Fullstack Web Developer",
+    "period": "12/2024 - 05/2025",
+    "start": "2024-12"
+  },
+  {
+    "id": "4",
+    "company": "Metrotect Digital Asia",
+    "role": "Laravel Developer",
+    "period": "04/2023 - 09/2024",
+    "start": "2023-04"
+  },
+  {
+    "id": "5",
+    "company": "PT Intiflex Hydratic Hosepital",
+    "role": "Back End Developer",
+    "period": "05/2021 - 11/2021",
+    "start": "2021-05"
+  },
+  {
+    "id": "6",
+    "company": "Lab Akselerasi",
+    "role": "Back End Developer Intern",
+    "period": "12/2019 - 03/2020",
+    "start": "2019-12"
   }
 ]

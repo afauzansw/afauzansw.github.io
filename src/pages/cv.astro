@@ -9,7 +9,7 @@ import { getProjectItems } from "@/lib/projects"
 // Experience dari koleksi JSON. Kalau kamu memakai src/data/experience.ts, ganti dua baris di bawah dengan:
 //   import { experience } from "@/data/experience"
 const experience = (await getCollection("experiences"))
-  .sort((a, b) => b.data.start.valueOf() - a.data.start.valueOf())
+  // .sort((a, b) => b.data.start.valueOf() - a.data.start.valueOf())
   .map((e) => e.data)
 
 const projects = await getProjectItems(cv.maxProjects)

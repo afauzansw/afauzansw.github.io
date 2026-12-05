@@ -1,7 +1,7 @@
 import { getCollection } from "astro:content"
 
 export async function getExperienceItems() {
-  const entries = (await getCollection("experiences")).sort((a, b) => Number(b.data.start) - Number(a.data.start))  
+  const entries = (await getCollection("experiences"))
 
   return Promise.all(
     entries.map(async (p) => {
