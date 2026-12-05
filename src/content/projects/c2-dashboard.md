@@ -1,6 +1,6 @@
 ---
 title: "komand.id"
-summary: "A real-time command and surveillance platform for police operations (Polri)."
+summary: "A real-time command and surveillance platform for police operations."
 stack: ["React", "Tailwindcss", "Python"]
 year: 2026
 featured: true
