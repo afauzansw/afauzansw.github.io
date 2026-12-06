@@ -1,4 +1,4 @@
-import Reveal from "@/components/shared/Reveal"
+import Reveal from "@/components/shared/reveal"
 import { techIcons } from "@/components/shared/tech-icons"
 import type { Skill } from "@/data/about"
 

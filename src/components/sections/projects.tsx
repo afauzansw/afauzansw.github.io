@@ -1,5 +1,5 @@
 import { Button, buttonVariants } from "@/components/ui/button"
-import ProjectGrid, { type ProjectItem } from "@/components/shared/ProjectGrid"
+import ProjectGrid, { type ProjectItem } from "@/components/shared/project-grid"
 import { ArrowRight } from "lucide-react"
 
 export default function Projects({ items }: { items: ProjectItem[] }) {

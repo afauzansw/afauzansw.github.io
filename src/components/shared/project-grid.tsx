@@ -1,5 +1,5 @@
 import { buttonVariants } from "@/components/ui/button"
-import Reveal from "@/components/shared/Reveal"
+import Reveal from "@/components/shared/reveal"
 import { STAGGER } from "@/lib/motion"
 
 export type ProjectItem = {
