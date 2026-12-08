@@ -8,10 +8,12 @@ import {
 } from "motion/react"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
-import type { ExperienceItem } from "@/data/experience"
 import { DURATION, EASE, VIEWPORT } from "@/lib/motion"
+import type { Experience } from "@/types/experience"
 
-const VISIBLE = 4 // jumlah peran yang tampil sebelum "Show earlier roles"
+
+// Animation Settings
+const VISIBLE = 4 // total experience before "Show earlier roles"
 
 // Durasi tiap tahap (detik). Urutan: titik -> teks -> garis -> baris berikutnya
 const T = { dot: DURATION.pop, text: DURATION.reveal, line: 0.4 }
@@ -47,10 +49,10 @@ const lineV: Variants = {
 }
 
 type RowProps = {
-  item: ExperienceItem
+  item: Experience
   index: number
-  hasLine: boolean   // garis ke titik berikutnya (semua baris kecuali yang terakhir)
-  allowed: boolean   // semua baris sebelumnya sudah selesai
+  hasLine: boolean
+  allowed: boolean
   open: boolean
   onToggle: () => void
   onDone: () => void
@@ -196,7 +198,7 @@ function Row({ item, index, hasLine, allowed, open, onToggle, onDone }: RowProps
   )
 }
 
-export default function Experience({ items }: { items: ExperienceItem[] }) {
+export default function Experience({ items }: { items: Experience[] }) {
   const reduce = Boolean(useReducedMotion())
   const [showAll, setShowAll] = useState(false)
   const [open, setOpen] = useState<number[]>([])

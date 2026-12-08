@@ -11,11 +11,10 @@ import Footer from "@/components/sections/footer"
 import About from "@/components/sections/about"
 import { about } from "@/data/about"
 import { getProjectItems } from "@/lib/projects"
-import { getExperienceItems } from "@/lib/experiences"
+import { experience } from "@/data/experiences"
 import DotField from "@/components/shared/dot-field";
 
 const projects = await getProjectItems(6)
-const experiences = await getExperienceItems()
 ---
 
 <Main
@@ -28,7 +27,7 @@ const experiences = await getExperienceItems()
   </div>
   <About {...about} client:visible />
 	<Projects items={projects} client:visible />
-  <Experience items={experiences} client:visible/>
+  <Experience items={experience} client:visible/>
   <Contact client:visible/>
   <Footer/>
 </Main>

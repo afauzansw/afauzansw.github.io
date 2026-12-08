@@ -1,16 +1,15 @@
 ---
-import { getCollection } from "astro:content"
 import { about } from "@/data/about"
 import { site } from "@/data/site"
 import { cv } from "@/data/cv"
-import { experiences } from "@/data/experiences"
+import { experience } from "@/data/experiences"
 import { getProjectItems } from "@/lib/projects"
 
 // Experience dari koleksi JSON. Kalau kamu memakai src/data/experience.ts, ganti dua baris di bawah dengan:
 //   import { experience } from "@/data/experience"
-const experience = (await getCollection("experiences"))
+// const experience = (await getCollection("experiences"))
   // .sort((a, b) => b.data.start.valueOf() - a.data.start.valueOf())
-  .map((e) => e.data)
+  // .map((e) => e.data)
 
 const projects = await getProjectItems(cv.maxProjects)
 
