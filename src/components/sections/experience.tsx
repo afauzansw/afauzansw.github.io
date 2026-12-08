@@ -152,7 +152,7 @@ function Row({ item, index, hasLine, allowed, open, onToggle, onDone }: RowProps
           onClick={onToggle}
           className={cn(
             headClass,
-            "group cursor-pointer rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            "group cursor-pointer rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           )}
         >
           {head}

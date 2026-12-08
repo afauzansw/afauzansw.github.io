@@ -1,7 +1,6 @@
 import type { CSSProperties } from "react"
-import { Button, buttonVariants } from "@/components/ui/button"
+import { Button } from "@/components/ui/button"
 
-const stack = ["Laravel", "Go", "React", "AI"]
 const step = (i: number) => ({ "--i": i }) as CSSProperties
 
 export default function Hero() {
@@ -29,17 +28,6 @@ export default function Hero() {
       <p className="rise mt-6 max-w-2xl text-lg text-muted-foreground" style={step(2)}>
         I turn complex backends into clean, fast interfaces.
       </p>
-
-      {/* <ul aria-label="Core technologies" className="rise mt-6 flex flex-wrap gap-2" style={step(3)}>
-        {stack.map((tech) => (
-          <li
-            key={tech}
-            className="rounded-full border border-border bg-secondary px-3 py-1 text-sm text-secondary-foreground"
-          >
-            {tech}
-          </li>
-        ))}
-      </ul> */}
 
       <div className="rise mt-10 flex flex-wrap gap-3" style={step(4)}>
         <a href="#projects">
