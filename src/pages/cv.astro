@@ -4,6 +4,7 @@ import { site } from "@/data/site"
 import { cv } from "@/data/cv"
 import { experience } from "@/data/experiences"
 import { getProjectItems } from "@/lib/projects"
+import { contacts } from "@/data/contact"
 
 // Experience dari koleksi JSON. Kalau kamu memakai src/data/experience.ts, ganti dua baris di bawah dengan:
 //   import { experience } from "@/data/experience"
@@ -18,7 +19,7 @@ const pretty = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$
 const contact: { text: string; href?: string }[] = [
   { text: site.email, href: `mailto:${site.email}` },
   { text: pretty(site.url), href: site.url },
-  ...site.links.filter((l) => l.cv).map((l) => ({ text: pretty(l.href), href: l.href })),
+  ...contacts.filter((l) => l.cv).map((l) => ({ text: pretty(l.href), href: l.href })),
   { text: site.location },
 ]
 

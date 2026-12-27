@@ -5,4 +5,5 @@ export type Contact = {
   value: string
   href: string
   icon: IconType
+  cv: boolean
 }
