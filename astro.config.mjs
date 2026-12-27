@@ -9,7 +9,7 @@ export default defineConfig({
 	site: "https://afauzansw.github.io",
 	integrations: [react()],
 	vite: {
-		optimizeDeps: { include: ["motion/react"] },
+		optimizeDeps: { include: ["motion/react", "react-icons/si", "react-icons/fa6"] },
 		plugins: [tailwindcss()],
 	},
 });

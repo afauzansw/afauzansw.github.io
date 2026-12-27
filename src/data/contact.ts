@@ -1,26 +1,28 @@
+import { FaEnvelope, FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa6"
+
 export const contacts = [
   {
     label: "Email",
     value: "affzn.dev@gmail.com",
     href: "mailto:affzn.dev@gmail.com",
-    icon: "mail"
+    icon: FaEnvelope
   },
   {
     label: "GitHub",
     value: "afauzansw",
     href: "https://github.com/afauzansw",
-    icon: "github"
+    icon: FaGithub
   },
   {
     label: "LinkedIn",
     value: "afauzansw",
     href: "https://www.linkedin.com/in/afauzansw",
-    icon: "linkedin"
+    icon: FaLinkedin
   },
   {
     label: "Instagram",
     value: "affzn_",
     href: "https://www.instagram.com/affzn_",
-    icon: "instagram"
+    icon: FaInstagram
   },
 ]
