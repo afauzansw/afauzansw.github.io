@@ -20,6 +20,5 @@ export const about = {
     { name: "Astro", icon: "astro" },
     { name: "Git", icon: "git" },
     { name: "GitHub Actions", icon: "githubActions" },
-    { name: "AI engineering", icon: "ai", note: "learning" },
   ] satisfies Skill[],
 }

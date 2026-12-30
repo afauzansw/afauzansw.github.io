@@ -20,7 +20,7 @@ export const contacts = [
     value: "afauzansw",
     href: "https://www.linkedin.com/in/afauzansw",
     icon: FaLinkedin,
-    cv: true,
+    cv: false,
   },
   {
     label: "Instagram",

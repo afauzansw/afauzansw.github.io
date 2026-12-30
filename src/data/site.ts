@@ -1,5 +1,5 @@
 export const site = {
-  name: "Ahmad Fauzan",
+  name: "Ahmad Fauzan Setyo Wicaksono",
   role: "Fullstack Developer",
   location: "Indonesia",
   url: "https://afauzansw.github.io",
