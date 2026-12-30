@@ -2,7 +2,7 @@ import type { Experience } from "@/types/experience";
 
 export const experience = [
   {
-    id: "1",
+    id: "nexteam-2021",
     company: "CV Nexteam Teknologi Indonesia",
     role: "Fullstack Web Developer",
     period: "05/2021 - Present",
@@ -12,7 +12,7 @@ export const experience = [
     stack: ["Laravel", "Go", "React"],
   },
   {
-    id: "2",
+    id: "sekawan-media-2025",
     company: "Sekawan Media",
     role: "Fullstack Web Developer",
     period: "01/2025 - 07/2025",
@@ -22,7 +22,7 @@ export const experience = [
     stack: ["Laravel", "Go", "React"],
   },
   {
-    id: "3",
+    id: "5758-creative-lab-2024",
     company: "5758 Creative Lab",
     role: "Fullstack Web Developer",
     period: "12/2024 - 05/2025",
@@ -32,7 +32,7 @@ export const experience = [
     stack: ["Laravel", "Go", "React"],
   },
   {
-    id: "4",
+    id: "metrotect-digital-asia-2023",
     company: "Metrotect Digital Asia",
     role: "Laravel Developer",
     period: "04/2023 - 09/2024",
@@ -42,7 +42,7 @@ export const experience = [
     stack: ["Laravel", "Go", "React"],
   },
   {
-    id: "5",
+    id: "intiflex-hydratic-hosepital-2021",
     company: "PT Intiflex Hydratic Hosepital",
     role: "Back End Developer",
     period: "05/2021 - 11/2021",
@@ -52,7 +52,7 @@ export const experience = [
     stack: ["Laravel", "Go", "React"],
   },
   {
-    id: "6",
+    id: "lab-akselerasi-2019",
     company: "Lab Akselerasi",
     role: "Back End Developer Intern",
     period: "12/2019 - 03/2020",

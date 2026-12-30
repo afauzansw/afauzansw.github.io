@@ -1,4 +1,5 @@
 ---
+expeienceId: "sekawan-media-2025"
 title: "Imajibox"
 summary: "One-line summary: the problem it solved and the outcome."
 stack: ["Laravel"]
