@@ -1,4 +1,5 @@
-export type Skill = { name: string; icon: string; note?: string }
+import type { Skill } from "@/types/about";
+import { SiAstro, SiGit, SiGithubactions, SiGo, SiInertia, SiLaravel, SiNuxt, SiPhp, SiReact, SiShadcnui, SiTailwindcss, SiTanstack, SiTypescript, SiVuedotjs, SiVuetify } from "react-icons/si";
 
 export const about = {
   tagline: "Backend roots, frontend craft.",
@@ -9,16 +10,20 @@ export const about = {
   ],
 
   skills: [
-    { name: "Laravel", icon: "laravel" },
-    { name: "Go", icon: "go" },
-    { name: "React", icon: "react" },
-    { name: "Tailwind CSS", icon: "tailwind" },
-    { name: "Inertia.js", icon: "inertia" },
-    { name: "TanStack", icon: "tanstack" },
-    { name: "shadcn/ui", icon: "shadcn" },
-    { name: "Nuxt", icon: "nuxt" },
-    { name: "Astro", icon: "astro" },
-    { name: "Git", icon: "git" },
-    { name: "GitHub Actions", icon: "githubActions" },
+    { name: "PHP", icon: SiPhp },
+    { name: "Laravel", icon: SiLaravel },
+    { name: "Go", icon: SiGo },
+    { name: "TypeScript", icon: SiTypescript },
+    { name: "React", icon: SiReact },
+    { name: "Vue.js", icon: SiVuedotjs },
+    { name: "Vuetify", icon: SiVuetify },
+    { name: "Tailwind CSS", icon: SiTailwindcss },
+    { name: "Inertia.js", icon: SiInertia },
+    { name: "TanStack", icon: SiTanstack },
+    { name: "shadcn/ui", icon: SiShadcnui },
+    { name: "Nuxt", icon: SiNuxt },
+    { name: "Astro", icon: SiAstro },
+    { name: "Git", icon: SiGit },
+    { name: "GitHub Actions", icon: SiGithubactions },
   ] satisfies Skill[],
 }
