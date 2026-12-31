@@ -25,7 +25,7 @@ export default function About() {
       </Reveal>
 
       <h3 className="mt-14 text-sm text-muted-foreground">Tools</h3>
-      <ul className="mt-4 grid grid-cols-4 md:grid-cols-10 gap-3">
+      <ul className="mt-4 grid grid-cols-4 md:grid-cols-5 lg:grid-cols-10 gap-3">
         {about.skills.map((s, i) => {
           const Icon = s.icon
           return (
