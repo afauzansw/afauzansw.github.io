@@ -1,6 +1,7 @@
 import { motion, MotionConfig, type Variants } from "motion/react"
 import { DISTANCE, DURATION, EASE, STAGGER, VIEWPORT } from "@/lib/motion"
 import { contacts } from "@/data/contact"
+import { Icon } from "lucide-react"
 
 // Daftar menjadwalkan tile satu per satu; tiap tile menjalankan ikon lalu teks
 const list: Variants = {
@@ -47,6 +48,7 @@ export default function Contact() {
           viewport={VIEWPORT}
         >
           {contacts.map((c) => {
+            const Icon = c.icon
             const external = c.href.startsWith("http")
             return (
               <motion.li key={c.label} variants={tile}>
@@ -59,7 +61,8 @@ export default function Contact() {
                     variants={chip}
                     className="grid size-11 shrink-0 place-items-center rounded-xl bg-secondary text-foreground transition-colors duration-200 group-hover:text-primary"
                   >
-                    {c.icon}
+                    {}
+                    <Icon className="size-7" />
                   </motion.span>
 
                   <motion.span variants={text} className="min-w-0">
