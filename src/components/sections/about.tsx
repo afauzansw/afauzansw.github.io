@@ -30,7 +30,7 @@ export default function About({ tagline, paragraphs, skills }: Props) {
         </div>
       </Reveal>
 
-      <h3 className="mt-14 text-sm text-muted-foreground">Skills</h3>
+      <h3 className="mt-14 text-sm text-muted-foreground">Tools</h3>
       <ul className="mt-4 grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6">
         {skills.map((s, i) => {
           const Icon = techIcons[s.icon]
