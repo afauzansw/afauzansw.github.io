@@ -12,9 +12,9 @@ import type { CSSProperties } from "react"
 import { cn } from "@/lib/utils"
 
 const links = [
+  { href: "/#about", label: "About" },
   { href: "/#projects", label: "Projects" },
   { href: "/#experience", label: "Experience" },
-  // { href: "/#contacts", label: "Contacts" },
 ]
 
 export default function Navbar() {
