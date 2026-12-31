@@ -1,4 +1,4 @@
-export const site = {
+export const profile = {
   name: "Ahmad Fauzan Setyo Wicaksono",
   role: "Fullstack Developer",
   location: "Indonesia",

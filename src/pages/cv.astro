@@ -1,6 +1,6 @@
 ---
 import { about } from "@/data/about";
-import { site } from "@/data/site";
+import { profile } from "@/data/profile";
 import { cv } from "@/data/cv";
 import { experience } from "@/data/experiences";
 import { getProjectItems } from "@/lib/projects";
@@ -18,17 +18,17 @@ const pretty = (u: string) =>
   u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 
 const contact: { text: string; href?: string }[] = [
-  { text: site.email, href: `mailto:${site.email}` },
-  { text: pretty(site.url), href: site.url },
+  { text: profile.email, href: `mailto:${profile.email}` },
+  { text: pretty(profile.url), href: profile.url },
   ...contacts
     .filter((l) => l.cv)
     .map((l) => ({ text: pretty(l.href), href: l.href })),
-  { text: site.location },
+  { text: profile.location },
 ];
 
 const summary = cv.summary ?? about.paragraphs[0];
 const skills = about.skills
-  .map((s) => (s.note ? `${s.name} (${s.note})` : s.name))
+  .map((s) => (s.name))
   .join(", ");
 ---
 
@@ -223,8 +223,8 @@ const skills = about.skills
 
     <main class="sheet">
       <header>
-        <h1>{site.name}</h1>
-        <p class="role">{site.role}</p>
+        <h1>{profile.name}</h1>
+        <p class="role">{profile.role}</p>
         <ul class="contact">
           {contact.map((c) => (
             <li>{c.href ? <a href={c.href}>{c.text}</a> : c.text}</li>
