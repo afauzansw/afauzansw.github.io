@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react"
 import { Button } from "@/components/ui/button"
+import { profile } from "@/data/profile"
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties
 
@@ -15,7 +16,7 @@ export default function Hero() {
           className="rise block text-base font-medium text-muted-foreground md:text-lg"
           style={step(0)}
         >
-          Hi, I’m Ahmad Fauzan Setyo Wicaksono, a <span className="text-primary">Software Engineer</span>
+          Hi, I’m {profile.name}, a <span className="text-primary">Software Engineer</span>
         </span>
         <span
           className="rise mt-4 block text-balance text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl md:text-6xl"
